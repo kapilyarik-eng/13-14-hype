@@ -1,0 +1,98 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    text-align: center;
+}
+
+.main {
+    display: flex;
+    margin: 20px;
+}
+
+.courses {
+    flex: 3;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.course {
+    background: white;
+    width: 300px;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px gray;
+}
+
+.image {
+    background-color: #ddd;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn1 {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.btn2 {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.btn1:hover, .btn2:hover {
+    opacity: 0.8;
+}
+
+.sidebar {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    height: fit-content;
+}
+
+.footer {
+    text-align: center;
+    margin: 30px;
+}
+
+.big-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.big-btn:hover {
+    background-color: #c0392b;
+}
