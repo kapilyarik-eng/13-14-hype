@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13-14Practic</title>
+    <script src="src/js/app.js" defer></script>
+    <link rel="stylesheet" href="src/style/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-school"></i>
+                    <span>Авиатехникум</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="#about" class="nav-link"><i class="fas fa-info-circle"></i> О техникуме</a></li>
+                    <li><a href="#teachers" class="nav-link"><i class="fas fa-chalkboard-teacher"></i> Преподаватели</a></li>
+                    <li><a href="#achievements" class="nav-link"><i class="fas fa-trophy"></i> Достижения</a></li>
+                </ul>
+                <ul class="nav-menu">
+                    <li><a href="src/learness/learness.html" class="nav-link"><i class="fas fa-address-book"></i> Курсы</a></li>
+                    <li><a href="src/contact/contact.html" class="nav-link"><i class="fas fa-address-book"></i> Контакты</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Пермский авиационный техникум имени А. Д. Швецова</h1>
+                <p class="hero-subtitle">Основан в 1876 году как Алексеевское реальное училище — одно из первых учреждений среднего профессионального образования на Западном Урале.</p>
+                <a href="#about" class="btn-hero">Узнать больше о нас</a>
+            </div>
+            <div class="hero-image">
+                <img src="img/XXL_height.webp" alt="Здание">
+            </div>
+        </section>
+        
+        <section class="about-section" id="about">
+            <div class="container">
+                <h2 class="section-title">О нашем техникуме</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Основан в 1876 году как Алексеевское реальное училище — одно из первых учреждений среднего профессионального образования на Западном Урале.</p>
+                        <p>Наши принципы:</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i>- Индивидуальный подход к каждому студенту</li>
+                            <li><i class="fas fa-check-circle"></i>- Высококвалифицированные Преподаватели</li>
+                            <li><i class="fas fa-check-circle"></i>- Современное оборудование и технологии</li>
+                            <li><i class="fas fa-check-circle"></i>- Развитие творческих и спортивных способностей</li>
+                            <li><i class="fas fa-check-circle"></i>- Безопасная и комфортная среда</li>
+                        </ul>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <h3 class="stat-number" data-count="1250">0</h3>
+                            <p class="stat-text">студентов</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-number" data-count="85">0</h3>
+                            <p class="stat-text">Преподавателей</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-number" data-count="56">0</h3>
+                            <p class="stat-text">Года работы</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-number" data-count="42">0</h3>
+                            <p class="stat-text">Направлений</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="teachers-section" id="teachers">
+            <div class="container">
+                <h2 class="section-title">Наши Преподаватели</h2>
+                <p class="section-subtitle">Профессионалы с многолетним опытом и любовью к своему делу</p>
+                <div class="teachers-grid" id="teachersContainer">
+                </div>
+            </div>
+        </section>
+
+        <section class="achievements-section" id="achievements">
+            <div class="container">
+                <h2 class="section-title">Наши достижения</h2>
+                <div class="achievements-content">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>Красные студенты</h3>
+                        <p>По результатам среди СУЗОВ, у студентов больше красных дипломов, из за пролитого борща</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-globe-europe"></i>
+                        </div>
+                        <h3>Международные победы</h3>
+                        <p>Наши ученики - призеры и победители разных соревнований по разным дисциплинам, только с конца</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>100% отчисление</h3>
+                        <p>Все выпускники 2023 и других годов стояли на пороге отчисления, но как настоящие студенты они сдали все за день до выпуска</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
